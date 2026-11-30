@@ -2,7 +2,7 @@ import { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
   appId: 'com.realaro.app',
-  appName: 'realaro',
+  appName: '7khoshe',
   webDir: 'dist/public',
   server: {
     androidScheme: 'https'
