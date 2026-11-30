@@ -55,7 +55,7 @@ export default function Home() {
 
       {/* Full Screen Iframe */}
       <iframe
-        src="https://airayar.ir/"
+        src="https://7khoshe.ir/panel/"
         className={`w-full h-full border-0 transition-opacity duration-700 ${
           !showSplash ? "opacity-100" : "opacity-0"
         }`}
