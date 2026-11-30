@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">airayar</string>
-    <string name="title_activity_main">airayar</string>
+    <string name="app_name">7khoshe</string>
+    <string name="title_activity_main">7khoshe</string>
     <string name="package_name">com.airayar.app</string>
     <string name="custom_url_scheme">com.airayar.app</string>
 </resources>
